@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+}
+
+body {
+    padding: 20px;
+}
+
+/* ul, ol {
+    list-style: none;
+} 
+
+li::before {
+    content: "www.";
+}
+
+li::after {
+    content: ".com";
+}
+
+ol li:nth-child(2) {
+    background-color: aqua;
+} */

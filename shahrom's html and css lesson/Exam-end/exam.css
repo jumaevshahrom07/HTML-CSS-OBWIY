@@ -1,0 +1,763 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.zagalovka1 {
+    display: flex;
+    width: 95%;
+    margin: 15px 0px 20px 25px;
+    height: 70px;
+    justify-content: space-between;
+    align-items: center;
+}
+.main2 {
+    display: flex;
+    gap: 5%;
+}
+.zagalovka1 p {
+    color: #4F4F4F;
+}
+.zoom {
+    background-color: #00C6BF;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    justify-content: center;
+    align-items: center;
+}
+.main6 {
+    display: flex;
+    gap: 5%;
+    width: 250px;
+}
+.kabinet {
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 50px;
+    background-color: #E3EFF5;
+    padding: 15px 30px;
+    color: #00578A;
+    font-weight: bolder;
+    border: none;
+    border-radius: 5px;
+}
+
+.zagalovka2 {
+    display: flex;
+    width: 96%;
+    margin: 15px auto;
+}
+.buttons11 {
+  display: flex;
+  gap: 28px; 
+  padding: 10px;
+  background-color: #fff;
+}
+
+.butttons2 {
+  background: none;
+  border: 1px dotted #ccc; 
+  cursor: pointer;
+  padding: 6px 15px;
+  font-family: inherit;
+  font-size: 16px;
+  color: #333;
+  
+
+  display: flex;
+  align-items: center;
+}
+
+.butttons2:hover {
+  background-color: #f0f7ff;
+  border-style: solid; 
+}
+
+.arrow {
+  margin-left: 8px;
+  font-size: 12px;
+  color: #666;
+}
+.rgbt3 {
+    width: 420px;
+    display: flex;
+    justify-content: space-around;
+    margin-left: 70px;
+}
+.butttonf {
+    width: 250px    ;
+    display: flex;
+}
+.icon {
+    width: 24px;
+    height: 20px;
+    margin-top: 15px;
+}
+.butttonf p {
+    font-size: 15px;
+    color: #141414;
+    margin-top: 17px;
+    margin-left: 5px;
+}
+.zapis {
+    margin: 5px 20px 0px 0px;
+    width: 220px;
+    height: 45px;
+    background-color: #00578A;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.zagalovka3 {
+    margin-top: 50px;
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    /* justify-content: space-around; */
+    background: linear-gradient(250deg, #0074B8, #00BAC6);
+}
+.right1 {
+    width: 50%;
+    margin-left: 100px;
+}
+.right1 h1 {
+    width: 550px;
+    font-size: 70px;
+    color: white;
+    margin-top: 100px;
+    font-weight: normal;
+    line-height: 65px;
+}
+.right1 p {
+    font-size: 22px;
+    color: #fff;
+    width: 550px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    line-height: 25px;
+}
+.zapiska {
+    width: 200px;
+    height: 45px;
+    background-color: #00C6BF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.zagalovka4 {
+    display: flex;
+    gap: 5%;
+    margin: 0px 95px;
+    margin-top: -60px;
+    margin-bottom: 40px;
+    
+}
+.mainn {
+    background-color: #dfecf3;
+    width: 35%;
+    height: 370px;
+    border: none;
+    border-radius: 5px;
+    padding-left: 35px;
+    padding-top: 20px;
+}
+.zagalovka4 h3 {
+    font-size: 24px;
+    border-bottom: 10px solid #C6D9E2;
+    display: block;
+    border-width: 2px;
+    border-right: 0px;
+    padding-bottom: 25px; 
+    margin-bottom: 30px;
+    margin-top: 10px;
+    width: 85%;
+}
+.zagalovka4 p {
+    font-size: 18px;
+    color: #141414;
+    margin-bottom: 15px;
+}
+.zagalovka4 button {
+    margin-top: 15px;
+    width: 220px;
+    height: 50px;
+    background-color: #00578A;
+    font-size: 15px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+
+
+.zagalovka5 {
+    width: 92%;
+    height: 50vh;
+    margin: 0px auto;
+    background: linear-gradient(250deg, #0074B8, #00BAC6);
+    border-radius: 15px;
+}
+.zagalovka5 h1 {
+    font-size: 40px;
+    padding: 50px 100px;
+    color: white;
+}
+.mainnn1 {
+    display: flex;
+    justify-content: space-between;
+}
+.mainnn1 p {
+    width: 280px;
+    padding: 60px 200px;
+    font-size: 20px;
+    color: white;
+    font-weight: normal;
+}
+.mainnn2 {
+    display: flex;
+    width: 100%;
+    gap: 1.4%;
+
+}
+.custom1 {
+    width: 25%;
+    margin-left: 100px;
+    padding: 20px 50px 20px 20px;
+    border-radius: 5px;
+    border: none;
+}
+.custom2 {
+    width: 25%;
+    margin-left: 100px;
+    padding: 20px 50px 20px 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: none;
+}
+.nom {
+    width: 310px;
+    padding: 15px 30px;
+    color: #141414;
+    border-radius: 5px;
+    border: none;
+}
+input::placeholder {
+    color: black; 
+}
+.tel {
+    width: 310px;
+    height: 38px;
+    margin-top: 20px;
+    padding: 10px 30px;
+    color: #141414;
+    border-radius: 5px;
+    border: none; 
+}
+.mainnn2 button {
+    width: 350px;
+    border-radius: 5px;
+    border: none; 
+    background-color: #00C6BF;
+    color: white;
+    font-weight: 600;
+}
+.check {
+    width: 20px;
+    height: 20px;
+    margin-top: 30px;
+}
+.otprav {
+    width: 350px;
+    margin-top: 27px;
+    color: white;
+}
+.zagalovka6 {
+    display: flex;
+    width: 92%;
+    margin: 35px auto;
+    gap: 15%;
+}
+.right2 h1 {
+    margin-top: 120px;
+    width: 500px;
+    font-size: 50px;
+    margin-bottom: 30px;
+    line-height: 40px;
+}
+.right2 p {
+    width: 550px;
+    color: #141414;
+    font-size: 20px;
+}
+.zagalovka7 {
+    display: flex;
+    width: 88%;
+    height: 120px;
+    gap: 8%;
+    margin: -35px auto;
+    padding: 50px 0px 50px 70px;
+    background-color: #F0F6F9;
+    border-radius: 5px;
+}
+.nomerr {
+    color: #017CC1;
+    font-weight: bolder;
+    font-size: 22px;
+    margin-left: 5px;
+    margin-top: 15px;
+}
+.let {
+    width: 230px;
+}
+.zagalovka8 {
+    width: 92%;
+    justify-content: space-between;
+    display: flex;
+    margin: 120px auto 50px auto;
+    font-size: 22px;
+}
+.main8 button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+}
+.rost {
+    background-color: #EAF6FF;
+    color: #017CC1;
+    font-weight: bolder;
+}
+.chap {
+    background-color: #017CC1;
+    color: white;
+    font-weight: bolder;
+}
+.zagalovka9 {
+    width: 92%;
+    display: flex;
+    margin: 0px auto;
+    border-radius: 8px;
+    gap: 4.3%;
+    height: 380px;
+}
+.main9 {
+    background-color: #F0F6F9;
+    height: 380px;
+}
+.main9 p {
+    width: 70%;
+    font-size: 16px;
+    margin: 25px;
+}
+.main9 button {
+    width: 84%;
+    height: 40px;
+}
+.zaa {
+    margin-left: 25px;
+    background-color: #00578A;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.akciya {
+    margin: 70px 0px 30px 80px;
+    font-size: 35px;
+}
+.zagalovka10 {
+    display: flex;
+    width: 92%;
+    margin: 0px auto;
+    gap: 2%;
+}
+.ru1 {
+    width: 50%;
+    height: 50%;
+}
+.ru2 {
+    width: 50%;
+    height: 395px;
+    border-radius: 10px;
+}
+
+.zagalovka11 {
+    width: 92%;
+    justify-content: space-between;
+    display: flex;
+    margin: 120px auto 50px auto;
+    font-size: 22px;
+}
+.main8 button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+}
+.rost {
+    background-color: #EAF6FF;
+    color: #017CC1;
+    font-weight: bolder;
+}
+.chap {
+    background-color: #017CC1;
+    color: white;
+    font-weight: bolder;
+}
+.zagalovka11 h2 {
+    width: 400px;
+}
+.zagalovka12 {
+    display: flex;
+    width: 92%;
+    justify-content: space-between;
+    margin: 20px auto;
+}
+.zagalovka12 h3 {
+    color: #017CC1;
+    margin-top: 15px;
+    font-size: 22px;
+}
+.main10 p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+.zagalovka13 {
+    display: flex;
+    width: 92%;
+    justify-content: space-between;
+    margin: 0px auto;
+}
+.main11 h3 {
+    margin: -10px 0px 5px 0px;
+    font-size: 25px;
+}
+.chislo {
+    margin-bottom: 25px;
+    color: #141414;
+    font-size: 22px;
+}
+.ivan {
+    width: 630px;
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: 500;
+}
+.main11 button {
+    width: 230px;
+    height: 50px;
+    border: 1.8px solid #017CC1;
+    background-color: white;
+    color: #017CC1;
+    font-weight: 550;
+    font-size: 14px;
+    margin-top: 35px;
+    border-radius: 5px;
+}
+.vrach {
+    margin-top: 25px;
+    font-size: 18px;
+}
+.kryatov {
+    color: #017CC1;
+    font-weight: 500;
+}
+.zagalovka14 {
+    width: 92%;
+    justify-content: space-between;
+    display: flex;
+    margin: 120px auto 30px auto;
+    font-size: 22px;
+}
+.main8 button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+}
+.rost {
+    background-color: #EAF6FF;
+    color: #017CC1;
+    font-weight: bolder;
+}
+.chap {
+    background-color: #017CC1;
+    color: white;
+    font-weight: bolder;
+}
+.zagalovka14 h2 {
+    width: 500px;
+    font-size: 40px;
+}
+.zagalovka15 {
+    display: flex;
+    width: 92%;
+    height: 470px;
+    margin: 0px auto;
+    gap: 2%;
+}
+.main12 img {
+    width: 447px;
+}
+.main12 {
+    background-color: #F0F6F9;
+}
+.uzi {
+    margin-top: 25px;
+    margin-left: 20px;
+    color: #017CC1;
+}
+.aplio {
+    margin-top: 5px;
+    margin-left: 20px;
+    color: #017CC1;
+    font-size: 28px;
+}
+.aparat {
+    width: 320px;
+    margin-top: 10px;
+    margin-left: 20px;
+    color: gray;
+    font-size: 16px;
+}
+.zagalovka16 {
+    width: 100%;
+    margin: 50px 0px;
+    height: 80vh;
+    background: linear-gradient(250deg, #0074B8, #00BAC6);
+}
+.main17 {
+    width: 84%;
+    padding: 50px 0px 0px 80px;
+    color: white;
+}
+.main17 button {
+    width: 180px;
+    height: 40px;
+    margin-left: 1100px;
+    
+    position: absolute;
+    left: ;
+    top: 5310px;
+    background-color: #00C6BF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.main14 {
+    display: flex;
+    width: 90%;
+    gap: 1.7%;
+    margin: 40px auto 20px auto;
+}
+.main14 h3 {
+    width: 250px;
+    margin-top: 20px;
+    font-size: 20px;
+    color: white;
+}
+.main14 p {
+    width: 240px;
+    margin-top: 10px;
+    color: white;
+    font-size: 14px;
+
+}
+.main15 {
+    display: flex;
+    margin-top: 20px;
+    gap: 10px;
+}
+.main16 h4 {
+    color: white;
+    margin-top: 5px;
+}
+.main15 p {
+    font-weight: 100;
+}
+.avg {
+    position: absolute;
+    top: 5738px;
+    left: ;
+    color: red;
+}
+.nawi {
+    margin-top: 70px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.zagalovka18 {
+    width: 92%;
+    margin: 0px auto;
+    display: flex;
+    gap: 1%;
+}
+.zagalovka18 img {
+    width: 20%;
+} 
+
+.zagalovka19 {
+    width: 92%;
+    margin: 15px auto;
+    display: flex;
+    gap: 1%;
+}
+.zagalovka19 img {
+    width: 20%;
+} 
+
+.zagalovka20 {
+    width: 92%;
+    justify-content: space-between;
+    display: flex;
+    margin: 120px auto 30px auto;
+    font-size: 22px;
+}
+.main8 button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+}
+.rost {
+    background-color: #EAF6FF;
+    color: #017CC1;
+    font-weight: bolder;
+}
+.chap {
+    background-color: #017CC1;
+    color: white;
+    font-weight: bolder;
+}
+.zagalovka20 h2 {
+    width: 500px;
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.zagalovka21 {
+    display: flex;
+    width: 92%;
+    margin: 20px auto;
+    gap: 5%
+}
+.zagalovka22 {
+    width: 320px;
+    height: 380px;
+    padding: 10px;
+    box-shadow: 0px 0px 3px skyblue;
+    border: 1px solid skyblue;
+}
+.zagalovka22 p {
+    margin-top: 30px;
+    color: #4F4F4F;
+}
+.lisenziya {
+    margin-top: 30px;
+    color: skyblue;
+    font-weight: normal;
+}
+.kak {
+    margin-top: 120px;
+    margin-left: 70px;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+.map {
+    width: 92%;
+    margin-left: 70px;
+    margin-bottom: 30px;
+}
+
+
+.last {
+    background-color: #F0F6F9;
+}
+.last button {
+    background-color: #F0F6F9;
+}
+.last {
+    padding-top: 30px !important;
+    display: flex;
+    padding: 0px 6%;
+    justify-content: space-between;
+}
+.lastp {
+    display: flex;
+    padding: 0px 6%;
+    background-color: #F0F6F9;
+    justify-content: space-between;
+    align-items: center;
+}
+.lastp p {
+    width: 27%;
+    color: #4F4F4F;
+    font-size: 20px;
+}
+.lastp h2, .lastp1 h2{
+    color: #00578A;
+}
+.lastp button {
+    color: #4F4F4F;
+    padding: 15px 30px;
+    font-size: 15px;
+    background-color: #E3EFF5;
+    border: none;
+}
+.lastp1 {
+    padding: 0px 6%;
+    display: flex;
+    background-color: #F0F6F9;
+}
+.last1 {
+    padding-bottom: 20px;
+    background-color: #F0F6F9;
+}
+.last1 .ppp {
+    text-align: end;
+    padding-left: 6%;
+    padding-right: 6%;
+    background-color: #F0F6F9;
+    font-size: 18px;
+}
+.lastp1 h2{
+    margin-left: 425px;
+    margin-right: 63px;
+}
+.lastp1 p {
+    font-size: 20px;
+    color: #4F4F4F;
+}
+.vkontacte {
+    display: flex;
+    padding: 0px 6%;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    background-color: #F0F6F9;
+}
+.vkontacte a {
+    color: #7F8D94;
+}
+.social {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.vkontacte p {
+    font-size: 18px;
+}
+.information {
+    margin: 10px 6%;
+    line-height: 1.4;
+}
+
+.increase {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 6680px;
+    left: 600px;
+}

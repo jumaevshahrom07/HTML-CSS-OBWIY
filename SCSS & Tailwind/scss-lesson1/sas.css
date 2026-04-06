@@ -1,0 +1,27 @@
+.main {
+  border: 3px solid gold;
+  width: 300px;
+  height: 300px;
+  font-size: 20px;
+  color: red;
+  background-color: green;
+  text-align: center;
+  background: linear-gradient(280deg, skyblue, violet);
+}
+.main .box {
+  font-size: 40px;
+}
+.main .box p {
+  color: red;
+  font-style: italic;
+  font-family: Arial, sans-serif;
+  font-weight: 800;
+  font-size: 40px;
+}
+
+.main1 {
+  width: 350px;
+  height: 350px;
+  background: linear-gradient(280deg, skyblue, lightgreen);
+  border: 3px solid yellow;
+}/*# sourceMappingURL=sas.css.map */

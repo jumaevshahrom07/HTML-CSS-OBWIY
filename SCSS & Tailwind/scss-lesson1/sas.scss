@@ -1,0 +1,35 @@
+$a: red;
+$size: 20px;
+$bgcolor: green;
+$b: 3px solid gold;
+@mixin box ($a, $b, $c) {
+    width: $a;
+    height: $b;
+    background: linear-gradient( 280deg, skyblue, lightgreen);
+    border: $c;
+}
+.main {
+    border: $b;
+    width: 300px;
+    height: 300px;
+    font-size: $size;
+    color: $a;
+    background-color: $bgcolor;
+    text-align: center;
+    background: linear-gradient( 280deg, skyblue, violet);
+    .box {
+        font-size: 2 * $size;
+        p {
+            color: $a;
+            font: {
+                style: italic;
+                family: Arial, sans-serif;
+                weight: 800;
+                size: 2 * $size;
+            }
+        }
+    }
+}
+.main1 {
+    @include box (350px ,350px,3px solid yellow);
+}

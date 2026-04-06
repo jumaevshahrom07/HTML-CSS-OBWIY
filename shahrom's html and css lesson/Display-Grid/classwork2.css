@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+}
+
+body {
+    padding: 30px;
+}
+
+.main {
+    height: 600px;
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    grid-template-rows: repeat(2, 200px);
+
+    /* justify-items: center;
+    align-items: center; */
+
+    /* place-items: center; */
+
+    /* justify-content: center;
+    align-content: center; */
+
+    place-content: center center;
+    border: 1px solid gold;
+}
+
+.box {
+    width: 50%;
+    height: 50%;  
+    border: 3px solid rgb(62, 188, 62);
+    background-color: yellow;
+}
+
+.box1 {
+    width: 50%;
+    height: 50%;
+
+    /* justify-self: end;
+    align-self: end; */
+    place-self: center center;
+}

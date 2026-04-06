@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+}
+// $w: 100px;
+// $h: 20px;
+// @mixin button ($size, $color) {
+//     background-color: $color;
+//     border-radius: 20px;
+//     border: none;
+//     @if $size == small {
+//         width: $w;
+//         height: $h;
+//     }
+//     @else if $size == medium {
+//         width: $w * 2;
+//         height: $h * 2;
+//     }
+//     @else if $size == large {
+//         width: $w * 3;
+//         height: $h * 3;
+//     }
+// }
+// .simple {
+//     @include button (small, blue)
+// }
+// .main {
+//     @include button (medium, green)
+// }
+// .block {
+//     @include button (large, orange)
+// }
+// .box {
+//     @include button (small, red)
+// }
+
+@for $i from 1 to 101 {
+    .fs-#{$i} {
+        font-size: #{$i}px;
+    }
+    .m-#{$i} {
+        margin: #{$i}px;
+    }
+    .fs-#{$i} {
+        margin-top: #{$i}px;
+    }
+}

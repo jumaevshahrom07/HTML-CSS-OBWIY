@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+}
+.all {
+    padding: 100px;
+    background-color: #EDF2F8;
+    display: grid;
+    gap: 20px;
+    grid-template-rows: repeat(2,310px);
+    grid-template-columns: repeat(4,280px);
+    justify-content: center;
+}
+.all .box {
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+    padding: 15px 10px 10px 25px;
+}
+.k {
+    background-color: white;
+}
+.daniel {
+    grid-column: 1/3;
+    background-color: #733FC8;
+}
+.jonathan {
+    background-color: #49556B;
+}
+.kira {
+    grid-column: 4/5;
+    grid-row: 1/3;
+}
+.patrick {
+    background-color: #18202D;
+    grid-column: 2/4;
+}
+.graduate {
+    display: flex;
+    padding-bottom: 30px;
+    gap: 15px;
+    align-items: center;
+}
+h2 {
+    font-weight: normal;
+}
+.h1 {
+    color: white;
+    padding-bottom: 20px;
+}
+h4 {
+    color: #CFCFCF;
+    font-weight: normal;
+}
+.h4 {
+    color: #49505A !important;
+}
+p {
+    color: #83878c;
+}
+.h2 {
+    color: #4B5258;
+    padding-bottom: 20px;
+}

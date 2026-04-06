@@ -1,0 +1,348 @@
+* {
+    margin: 0;
+}
+body {
+    margin-top: 25px;
+    margin-left: 10px;
+    margin-right: 15px;
+    height: 450vh;
+}
+.all {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    height: 40px;
+}
+.all span {
+    margin-left: 8px;
+}
+.all p {
+    margin: 0px 30px;
+}
+.right {
+    display: flex;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    background-image: url(./architect.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: 50% 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main h1 {
+    font-size: 40px;
+    font-weight: normal;
+}
+.text {
+    background-color: rgba(0, 0, 0, 0.722);
+    padding: 10px 15px;
+    margin-right: 10px;
+}
+.projects {
+    font-size: 24px;
+    border-bottom: 0.5px solid rgb(240, 239, 239);
+    padding-bottom: 20px;
+    margin-top: 60px;
+    margin-bottom: 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.all2 {
+    display: flex;
+    width: 98%;
+    height: 30vh;
+    margin-right: 20px;
+    margin-left: 20px;
+    color: white;
+    gap: 1%;
+}
+.all2 span {
+    background-color: black;
+    font-size: 18px;
+    padding: 10px 15px 10px 15px;
+}
+.first {
+    width: 24%;
+    height: 30vh;
+    background-image: url(./Summer.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding-top: 10px;
+}
+.second {
+    width: 24%;
+    height: 30vh;
+    background-image: url(./brick.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding-top: 10px;
+}
+.third {
+    width: 24%;
+    height: 30vh;
+    background-image: url(./renovated.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding-top: 10px;
+}
+.forth {
+    width: 24%;
+    height: 30vh;
+    background-image: url(./barn.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding-top: 10px;
+}
+
+.all3 {
+    display: flex;
+    width: 98%;
+    height: 30vh;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-top: 30px;
+    color: white;
+    gap: 1%;  
+}
+.all3 span {
+    background-color: black;
+    font-size: 18px;
+    padding: 10px 15px 10px 15px;
+}
+.firstt {
+    width: 24%;
+    height: 30vh;
+    background-image: url(./brick.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding-top: 10px;
+}
+.secondd {
+    width: 24%;
+    height: 30vh;
+    background-image: url(./Summer.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding-top: 10px;
+}
+.thirdd {
+    width: 24%;
+    height: 30vh;
+    background-image: url(./barn.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding-top: 10px;
+}
+.forthh {
+    width: 24%;
+    height: 30vh;
+    background-image: url(./renovated.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding-top: 10px;
+}
+.about {
+    font-size: 26px;
+    border-bottom: 0.5px solid rgb(240, 239, 239);
+    padding-bottom: 20px;
+    margin-top: 100px;
+    margin-bottom: 15px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.all4 {
+    display: flex;
+    width: 98%;
+    height: 65vh;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-top: 30px;
+    gap: 1%;
+}
+.txt2 {
+    font-size: 19px;
+    margin-bottom: 40px;
+    margin-left: 20px;
+}
+.foto1 {
+    width: 24%;
+}
+.foto1 img {
+    width: 100%;
+}
+.foto1 p {
+    margin-top: 12px;
+}
+.doe {
+    font-size: 25px;
+    font-weight: normal;
+}
+.ceo {
+    font-size: 16px;
+    color: gray;
+}
+.phasellus {
+    font-size: 18px;
+}
+.foto2 {
+    width: 24%;
+}
+.foto2 img {
+    width: 100%;
+}
+.foto2 p {
+    margin-top: 12px;
+}
+.doe {
+    font-size: 25px;
+    font-weight: normal;
+}
+.ceo {
+    font-size: 16px;
+    color: gray;
+}
+.phasellus {
+    font-size: 18px;
+}
+button {
+    width: 350px;
+    height: 40px;
+}
+.contact{
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  font-size: 18px;
+}
+
+.contact:hover {
+  background-color: lightgray;
+}
+
+.foto3 {
+    width: 24%;
+}
+.foto3 img {
+    width: 100%;
+}
+.foto3 p {
+    margin-top: 12px;
+    font-size: ;
+}
+.doe {
+    font-size: 25px;
+    font-weight: normal;
+}
+.ceo {
+    font-size: 16px;
+    color: gray;
+}
+.phasellus {
+    font-size: 18px;
+}
+button {
+    width: 350px;
+    height: 40px;
+}
+.contact{
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  font-size: 18px;
+}
+
+.contact:hover {
+  background-color: lightgray;
+}
+
+.foto4 {
+    width: 24%;
+}
+.foto4 img {
+    width: 100%;
+}
+.foto4 p {
+    margin-top: 12px;
+    font-size: ;
+}
+.doe {
+    font-size: 25px;
+    font-weight: normal;
+}
+.ceo {
+    font-size: 16px;
+    color: gray;
+}
+.phasellus {
+    font-size: 18px;
+}
+button {
+    width: 350px;
+    height: 40px;
+}
+.contact{
+  margin-top: 20px;
+  border: none;
+  font-size: 16px;
+}
+
+.contact:hover {
+  background-color: lightgray;
+}
+
+.contactt {
+    margin-top: 60px;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 25px;
+    border-bottom: 1px solid rgb(230, 230, 230);
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+input {
+    width: 97%;
+    height: 20px;
+    margin-left: 20px;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 30px;
+    border: 1px rgb(234, 233, 233) solid;
+}
+#send {
+    width: 160px;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    border: none;
+    margin-bottom: 50px;
+    margin-left: 20px;
+}
+.map {
+    width: 98.5%;
+    margin: 0px 20px;
+    margin-bottom: 5px;
+}
+.power {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    color: white;
+    margin-left: -10px;
+    padding-right: 40px;
+    font-size: 18px;
+}
+a:hover {
+    color: white;
+}

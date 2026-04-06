@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+}
+.box {
+    width: 20px;
+    border: 5px solid red;
+    height: 200px;
+    text-align: center;
+    font-size: 40px;
+}
+.all {
+    height: 300px;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+}
+.boxa {
+    flex-grow: 1;
+}
+.boxb {
+    flex-grow: 1;
+}
+.boxc {
+    flex-grow: 1;
+}

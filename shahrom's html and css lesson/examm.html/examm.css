@@ -1,0 +1,913 @@
+* {
+    margin: 0;
+}
+button {
+    border-radius: 5px;
+}
+.all {
+    background-color: #FCFCFC;
+    padding-bottom: 10px;
+}
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FCFCFC;
+    padding: 10px 20px;
+}
+.wimg, .info4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo p, .logo a {
+    color: #4F4F4F;
+}
+.whatsapp h3 {
+    color: #00578A;
+}
+.info4 .kabinet {
+    background-color: #E3EFF5;
+    color: #00578A;
+    padding: 9px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 17px;
+}
+#call, .menu1, #call1 {
+    display: none;
+}
+.doctors {
+    display: flex;
+    background-color: white;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 1.4%;
+    padding: 7px;
+    padding-left: 30px;
+    border-radius: 5px;
+}
+.doctors1 {
+    display: flex;
+    justify-content: space-between;
+    width: 63%;
+}
+.doctors1 button, .doctor button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    border: none;
+    background-color: white;
+    font-size: 15px;
+}
+.doctor .for {
+    font-weight: normal;
+}
+.doctor {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+.doctor .button {
+    background-color: #00578A;
+    color: white;
+    padding: 14px 30px;
+    margin-left: 20px;
+}
+.healthy {
+    background:linear-gradient(90deg, #00BAC6, #0074B8);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-top: 40px;
+}
+h1 {
+    font-size: 60px;
+    line-height: 50px;
+}
+p {
+    line-height: 30px;
+}
+.healthy1 {
+    width: 36%;
+}
+.healthy1 p {
+    font-size: 22px;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+.healthy button, .blog button, .blog3 button{
+    color: white;
+    background-color: #00C6BF;
+    border: none;
+    padding: 20px 60px;
+    font-size: 20px;
+    margin-top: 50px;
+}
+.alldoctors {
+    display: flex;
+    justify-content: space-between;
+    margin: -50px 6%;
+}
+.alldoctors1 {
+    background-color: #F0F6F9;
+    width: 19%;
+    padding: 30px;
+    border-radius: 5px;
+}
+.alldoctors1 h2 {
+    margin-bottom: 20px;
+    color: #141414;
+}
+.alldoctors1 p {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #141414;
+}
+.alldoctors1 button, .mrt1 button {
+    background-color: #00578A;
+    border: none;
+    padding: 15px 50px;
+    color: white;
+    font-size: 17px;
+    margin-top: 30px;
+    width: 100%;
+}
+.name {
+    margin-top: 100px;
+    background: linear-gradient(90deg, #00BAC6, #0074B8);
+    margin: 100px 6% 40px 6%;
+    padding: 80px 5%;
+    border-radius: 15px;
+}
+.name1 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 70px;
+}
+.name1 p {
+    font-size: 20px;
+    color: white;
+    width: 25%;
+    padding-right: 40px;
+}
+.name1 h1 {
+    color: white;
+}
+form {
+    display: grid;
+    grid-template-rows: repeat(2, 70px);
+    grid-template-columns: repeat(3, 380px);
+    gap: 20px;
+}
+select, input {
+    display: block;
+    padding: 10px;
+    font-size: 19px;
+    border: none;
+    border-radius: 5px;
+    padding-left: 20px;
+}
+form button {
+    font-size: 18px;
+    border: none;
+    background-color: #00C6BF;
+    color: white;
+}
+#checkbox {
+    width:40px;
+    height: 20px;
+}
+.checkbox1 {
+    display: flex;
+    gap: 10px;
+}
+.checkbox1 p, .checkbox1 a {
+    color: white;
+    font-size: 18px;
+}
+.our {
+    display: flex;
+    align-items: center;  
+    margin: 0px 6%;  
+}
+.our1 {
+    width: 50%;
+}
+.our1 p {
+    font-size: 20px;
+    margin-top: 40px;
+    width: 550px;
+}
+.plus {
+    display: flex;
+    margin: 0 6%;
+    justify-content: space-between;
+    padding: 50px 5%;
+    background-color: #F0F6F9;
+    border-radius: 10px;
+}
+.plus1 h2{
+    color: #017CC1;
+    font-size: 33px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.plus1 p {
+    font-size: 21px;
+    line-height: 25px;
+}
+.popular {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 150px 6%;
+    margin-bottom: 0px;
+}
+.popular1 button {
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    
+    font-size: 22px;
+    border: none;
+    margin-left: 10px;
+}
+.popular1 #popular2 {
+    background-color: #EAF6FF;
+    color: #017CC1;
+}
+.popular1 #popular3 {
+    background-color: #017CC1;
+    color: white;
+}
+.mrt {
+    margin: 10px 6%;
+    display: flex;
+    gap: 37px;
+    margin-top: 30px;
+}
+.mrt1 {
+    background-color: #F0F6F9;
+    padding-bottom: 30px;
+    border-radius: 10px;
+}
+.mrt1 h2{
+    margin-top: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.mrt1 button {
+    width: 86%;
+    margin-left: 20px;
+}
+.mrt1 .h2 {
+    margin-bottom: 28px;
+}
+.h1 {
+    margin-left: 6%;
+    margin-bottom: 50px;
+    margin-top: 100px;
+}
+.hualuform {
+    margin-left: 6%;
+    display: flex;
+    gap: 50px;
+}
+.hualuform1 {
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(90deg,#00BAC6, #0074B8);
+    padding-left: 40px;
+    border-radius: 15px;
+}
+.hualuform1 img {
+    border-top-left-radius: 200px;
+    border-bottom-left-radius: 200px;
+}
+.hualuform2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.hualuform2 h1 {
+    font-size: 70px;
+    color: white;
+    margin-bottom: 20px;
+}
+.hualuform2 p {
+    font-size: 34px;
+    color: white;
+}
+.september {
+    background-color: #65EAE5;
+    padding: 10px 0px;
+    text-align: center;
+    font-size: 20px;
+    border-radius: 10px;
+}
+.popularr h1{
+    width: 50%;
+}
+.andrey {
+    display: flex;
+    margin: 10px 6%;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.andrey1 h2{
+    color: #017CC1;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.andrey1 p {
+    font-size: 20px;
+}
+.aprel {
+    color: #141414;
+    font-size: 19px;
+}
+.tatyana {
+    margin: 50px 6%;
+    display: flex;
+    justify-content: space-between;
+}
+.tatyana1 {
+    width: 45%;
+}
+.tatyana1 img {
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+.tatyana1 p {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+.tatyana1 button {
+    border: 1px solid #017CC1 ;
+    color: #017CC1;
+    padding: 20px 60px;
+    font-size: 16px;
+    margin-bottom: 30px;
+    background-color: white;
+}
+.tatyana1 span {
+    color: #017CC1;
+}
+.aplio {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 6%;
+    
+}
+.aplio1 {
+    background-color: #F0F6F9;
+    width: 31.4%;
+    border-radius: 10px;
+    padding-bottom: 40px;
+}
+.aplio1 h4, .aplio1 h2 {
+    color: #017CC1;
+    padding-left: 20px;
+}
+.aplio1 h2{
+    font-size: 40px;
+}
+.aplio1 h4 {
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+.aplio1 p {
+    color: #4F4F4F;
+    font-size: 18px;
+    line-height: 1.2;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.blog {
+    background:linear-gradient(90deg, #02B4C6,#0074B8);
+    color: white;
+    margin-top: 100px;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.bloggg {
+    background: linear-gradient(90deg,#02B4C6,#0074B8);
+    display: flex;
+    color: white;
+    padding: 20px 6%;
+    justify-content: space-between;
+}
+.blog3 {
+    width: 23%;
+}
+.blog3 h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.blog3 img {
+    width: 100%;
+}
+.blog3 p {
+    line-height: 1.4;
+    font-size: 18px;
+}
+.blog3 button {
+    display: none;
+}
+.blog button {
+    margin: 0 !important;
+}
+.savina {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.savina p {
+    font-size: 16px;
+}
+.savina #savinaimg {
+    width: auto;
+}
+.hh1 {
+    text-align: center;
+    margin-top: 100px;
+}
+.partners {
+    margin: 40px 6%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+.license {
+    display: flex;
+    margin: 30px 6%;
+    justify-content: space-between; 
+    gap: 30px;
+}
+.license1 img{
+    border:1px solid #BEE1F6;
+    padding: 25px;
+    border-radius: 10px;
+}
+.license1 p {
+    line-height: 1.4;
+    font-size: 17px;
+}
+.license1 .license2 {
+    color: #017CC1;
+}
+.h11 {
+    margin: 130px 6% 50px 6%;
+}
+.img11 {
+    margin-left: 6%;
+    margin-right: 6%;
+}
+#map {
+    display: none;
+}
+.last {
+    background-color: #F0F6F9;
+}
+.last button {
+    background-color: #F0F6F9;
+}
+.last {
+    
+    padding-top: 30px !important;
+    display: flex;
+    padding: 0px 6%;
+    justify-content: space-between;
+}
+.lastp {
+    display: flex;
+    padding: 0px 6%;
+    background-color: #F0F6F9;
+    justify-content: space-between;
+    align-items: center;
+}
+.lastp p {
+    width: 27%;
+    color: #4F4F4F;
+    font-size: 20px;
+}
+.lastp h2, .lastp1 h2{
+    color: #00578A;
+}
+.lastp button, .lastp1 .zvonok1 {
+    color: #4F4F4F;
+    padding: 15px 30px;
+    font-size: 15px;
+    background-color: #E3EFF5;
+    border: none;
+}
+.lastp1 {
+    padding: 0px 6%;
+    display: flex;
+    background-color: #F0F6F9;
+}
+.last1 {
+    padding-bottom: 20px;
+    background-color: #F0F6F9;
+}
+.last1 .ppp {
+    text-align: end;
+    padding-left: 6%;
+    padding-right: 6%;
+    background-color: #F0F6F9;
+    font-size: 18px;
+}
+.lastp1 h2{
+    margin-left: 425px;
+    margin-right: 63px;
+}
+.lastp1 p {
+    font-size: 20px;
+    color: #4F4F4F;
+}
+.vkontacte {
+    display: flex;
+    padding: 0px 6%;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    background-color: #F0F6F9;
+}
+.vkontacte a {
+    color: #7F8D94;
+}
+.social {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.vkontacte p {
+    font-size: 18px;
+}
+.information {
+    margin: 20px 6%;
+    line-height: 1.4;
+}
+.g, .zvonok1, .ppp1, .medic1, .ppp2, #a{
+    display: none;
+}
+@media(max-width:520px) {
+    .logo {
+        background-color: white;
+    }
+    .inf {
+        display: none;
+    }
+    #call {
+        display: block;
+        margin-left: 60px;
+    }
+    #call1 {
+        display: block;
+    }
+    .menu1 {
+        display: block;
+        display: flex;
+        align-items: center;
+        gap: 10px;  
+        font-size: 20px;
+    }
+    .menu1 p {
+        color: #7F8D94;
+
+    } 
+    .doctors {
+        display: none;
+    }
+    .healthy {
+        flex-direction: column;
+        justify-content: center;
+    }
+    .healthy img {
+        width: 90%;
+        margin-top: 30px;
+    }
+    .healthy1 {
+        width: 90%;
+    }
+    .healthy1 button {
+        padding-left: 90px;
+        padding-right: 90px;
+    }
+    .alldoctors {
+        flex-direction: column;
+        margin: -30px auto;
+        gap: 10px;
+    }
+    .alldoctors1 {
+        width: 60%;
+        margin: auto;
+    }
+    .alldoctors1 h2 {
+        font-size: 30px;
+    }
+    .alldoctors1 p {
+        font-size: 22px;
+        margin-top: 30px;
+    }
+    hr {
+        margin-top: 30px;
+    }
+    .alldoctors1 button {
+        padding: 20px 50px;
+        font-size: 19px;
+    }
+    .name1 {
+        flex-direction: column;
+        margin-bottom: 30px;
+    }
+    .name1 p {
+        padding-right: 0;
+        width: 90%;
+        padding-top: 40px;
+        font-size: 21px;
+    }
+    .name1 h1 {
+        width: 70%;
+        
+
+    }
+    form {
+        grid-template-rows: repeat(6, 70px);
+        grid-template-columns: repeat(1,100%);
+    }
+    #select2 {
+        grid-row: 1/2;
+        grid-column: 1/2;
+    }
+    #select3 {
+        grid-row: 2/3;
+        grid-column: 1/2;
+    }
+    #input {
+        grid-row: 3/4;
+        grid-column: 1/2;
+    }
+    #input1 {
+        grid-row: 4/5;
+        grid-column: 1/2;
+    }
+    .our img {
+        display: none;
+    }
+    .our {
+        margin-top: 70px;
+        width: 90%;
+    }
+    .our1 h1 {
+        font-size: 45px;
+    }
+    .our1{
+        width: 100%;
+    }
+    .our1 p {
+        width: 100%;
+        margin-top: 20px;
+        font-size: 21px;
+    }
+    .plus {
+        flex-wrap: wrap;
+        padding: 20px;
+        justify-content: space-between;
+        margin-top: 30px;
+        gap: 40px 0px;
+    }
+    .plus1 p {
+        font-size: 20px;
+        width: 95%;
+    }
+    .plus1 {
+        width: 50%;
+    }
+    .popular {
+        flex-direction: column;
+        align-items: start;
+        margin-top: 100px;
+    }
+    .popular h1 {
+        font-size: 45px;
+    }
+    .popular1 {
+        margin-top: 50px;
+    }
+    .mrtt {
+        display: none;
+    }
+    .mrt1 img {
+        width: 100%;
+    }
+    .mrt1 {
+        margin-top: 10px;
+    }
+    .hualuform {
+        width: 100%;
+        margin-left: 0;
+    }
+    .hualuformm1 {
+        display: none;
+    }
+    
+    .hualuform1 {
+        flex-direction: column;
+        width: 90%;
+        margin: auto;
+        padding-top: 20px;
+        padding-left: 15px;
+    }
+    .hualuform2 h1 {
+        margin-top: 30px;
+    }
+    .september {
+        width: 50%;
+    }
+    .anndrey {
+        display: none;
+    }
+    .andrey.tatyana {
+        margin: 30px 6%;
+    }
+    .andrey1 {
+        margin-left: 5%;
+    }
+    .andrey1 img {
+        width: 400px;
+    }
+    .popularr h1 {
+        width: 100%;
+        font-size: 40px;
+    }
+    .tatyana2, .aplio2, .blogg3, .blog button, .image49 {
+        display: none;
+    }
+    .tatyana1 {
+        width: 100%;
+    }
+    .tatyana1 img {
+        margin-top: 0px;
+        margin-bottom: 15px;
+    }
+    .aplio1 {
+        width: 100%;
+    }
+    .aplio1 img {
+        width: 100%;
+    }
+    .blog3 {
+        width: 100%;
+    }
+    .blog h1 {
+        width: 100%;
+        font-size: 40px;
+    }
+    .blog3 button {
+        display: block;
+        width: 100%;
+    }
+    .partners img{
+        width: 31%;
+    }
+    #logo13 {
+        margin-left:80px;
+    }
+    .license1 img {
+        width: 87%;
+    }
+    .license1 {
+        width: 100%;
+    }
+    .license1 p {
+        font-size: 22px;
+        margin-top: 20px;
+    }
+    .img11 {
+        display: none;
+    }
+    #map {
+        display: block;
+        width: 90%;
+        margin: 0px 5%;
+    }
+    .last {
+        flex-direction: column;
+    }
+    .doctors10 {
+        flex-direction: column;
+    }
+    .lastp .medic {
+        display: none;
+    }
+    .lastp .zvonok {
+        display: none;
+    }
+    .lastp1{
+        flex-direction: column;
+    }
+    .lastp1 h2 {
+        margin-left: 0;
+    }
+    .gg, .ppp {
+        display: none;
+    }
+    .g, .zvonok1, .ppp1, .medic1, .pp2, #a {
+        display: block;
+    }
+    .vkontacte {
+        flex-wrap: wrap;
+        gap: 40px 0px;
+    }
+    .vkontacte a {
+        display: none;
+    }
+    .social {
+        margin-bottom: 40px;
+    }
+    .vkontacte {
+        gap: 10px 20px;
+    }
+    .vkontacte p {
+        font-size: 24px;
+    }
+    .vkontacte .ppp1 {
+        font-size: 24px;
+    }
+    .medic1 {
+        margin: 0 5%;
+        font-size: 24px;
+    }
+    #a {
+        margin: 0 5%;
+        color: #7F8D94;
+        font-size: 18px;
+    }
+    .doctors10 button{
+        margin-top: 20px;
+        font-size: 28px;
+    }
+    .last1 h2{
+        margin-top: 10px;
+        font-size: 28px;
+    }
+    .g {
+        margin-top: 20px;
+    }
+    .zvonok1 {
+        margin-top: 30px;
+    }
+    .information {
+        font-size: 18px;
+    }
+}
+<div class="last">
+        <img src="./logo (3).svg" alt="">
+        <div class="doctors1">
+            <button>Направления</button>
+            <button>Услуги</button>
+            <button>Врачи</button>
+            <button>Отзывы</button>
+            <button>Акции</button>
+            <button>О центре <img src="./Polygon 1.png" alt=""></button>
+            <button>Детство</button>
+            <button>Контакты</button>
+        </div>
+    </div>
+    <div class="last1">
+        <div class="lastp">
+            <p>© 2011-2023 Городской Медицинский Центр. Все права защищены.</p>
+            <h2>8 (495) 926-06-03</h2>
+            <p>г. Мытищи, ул.Рождественская, д.7</p>
+            <button>Заказать обратный звонок</button>
+        </div>
+        <div class="lastp1">
+            <h2>8 (495) 588-08-80</h2>
+            <p>Ежедневно<span>с 9.00 до 21.00</span></p>
+        </div>
+        <p class="ppp">info@gormedcentre.ru</p>
+        <div class="vkontacte">
+            <a href="">Политика конфиденциальности</a>
+            <div class="social">
+                <img src="./social.png" alt="">
+                <p>Написать в Whatsapp</p>
+            </div>
+            <div class="social">
+                <img src="./social (2).png" alt="">
+                <p>Vkontakte</p>
+            </div>
+            <div class="social">
+                <img src="./icon.png" alt="">
+                <p>Версия для слабовидящих</p>
+            </div>
+        </div>
+    </div>
+    <p class="information">Информация о ценах носит уведомительный характер и не является публичной офертой. Действующий прейскурант, заверенный печатью и подписью руководителя, находится на информационных стендах Центра. Деятельность ООО «ГМЦ» осуществляется на основании действующей лицензии, выданной Департаментом здравоохранения города Москвы.</p>
+    <p class="information">Имеются противопоказания. Необходимо проконсультироваться со специалистом</p>

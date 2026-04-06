@@ -1,0 +1,1203 @@
+* {
+  margin: 0;
+}
+
+.fs-1 {
+  font-size: 1px;
+}
+
+.m-1 {
+  margin: 1px;
+}
+
+.fs-1 {
+  margin-top: 1px;
+}
+
+.fs-2 {
+  font-size: 2px;
+}
+
+.m-2 {
+  margin: 2px;
+}
+
+.fs-2 {
+  margin-top: 2px;
+}
+
+.fs-3 {
+  font-size: 3px;
+}
+
+.m-3 {
+  margin: 3px;
+}
+
+.fs-3 {
+  margin-top: 3px;
+}
+
+.fs-4 {
+  font-size: 4px;
+}
+
+.m-4 {
+  margin: 4px;
+}
+
+.fs-4 {
+  margin-top: 4px;
+}
+
+.fs-5 {
+  font-size: 5px;
+}
+
+.m-5 {
+  margin: 5px;
+}
+
+.fs-5 {
+  margin-top: 5px;
+}
+
+.fs-6 {
+  font-size: 6px;
+}
+
+.m-6 {
+  margin: 6px;
+}
+
+.fs-6 {
+  margin-top: 6px;
+}
+
+.fs-7 {
+  font-size: 7px;
+}
+
+.m-7 {
+  margin: 7px;
+}
+
+.fs-7 {
+  margin-top: 7px;
+}
+
+.fs-8 {
+  font-size: 8px;
+}
+
+.m-8 {
+  margin: 8px;
+}
+
+.fs-8 {
+  margin-top: 8px;
+}
+
+.fs-9 {
+  font-size: 9px;
+}
+
+.m-9 {
+  margin: 9px;
+}
+
+.fs-9 {
+  margin-top: 9px;
+}
+
+.fs-10 {
+  font-size: 10px;
+}
+
+.m-10 {
+  margin: 10px;
+}
+
+.fs-10 {
+  margin-top: 10px;
+}
+
+.fs-11 {
+  font-size: 11px;
+}
+
+.m-11 {
+  margin: 11px;
+}
+
+.fs-11 {
+  margin-top: 11px;
+}
+
+.fs-12 {
+  font-size: 12px;
+}
+
+.m-12 {
+  margin: 12px;
+}
+
+.fs-12 {
+  margin-top: 12px;
+}
+
+.fs-13 {
+  font-size: 13px;
+}
+
+.m-13 {
+  margin: 13px;
+}
+
+.fs-13 {
+  margin-top: 13px;
+}
+
+.fs-14 {
+  font-size: 14px;
+}
+
+.m-14 {
+  margin: 14px;
+}
+
+.fs-14 {
+  margin-top: 14px;
+}
+
+.fs-15 {
+  font-size: 15px;
+}
+
+.m-15 {
+  margin: 15px;
+}
+
+.fs-15 {
+  margin-top: 15px;
+}
+
+.fs-16 {
+  font-size: 16px;
+}
+
+.m-16 {
+  margin: 16px;
+}
+
+.fs-16 {
+  margin-top: 16px;
+}
+
+.fs-17 {
+  font-size: 17px;
+}
+
+.m-17 {
+  margin: 17px;
+}
+
+.fs-17 {
+  margin-top: 17px;
+}
+
+.fs-18 {
+  font-size: 18px;
+}
+
+.m-18 {
+  margin: 18px;
+}
+
+.fs-18 {
+  margin-top: 18px;
+}
+
+.fs-19 {
+  font-size: 19px;
+}
+
+.m-19 {
+  margin: 19px;
+}
+
+.fs-19 {
+  margin-top: 19px;
+}
+
+.fs-20 {
+  font-size: 20px;
+}
+
+.m-20 {
+  margin: 20px;
+}
+
+.fs-20 {
+  margin-top: 20px;
+}
+
+.fs-21 {
+  font-size: 21px;
+}
+
+.m-21 {
+  margin: 21px;
+}
+
+.fs-21 {
+  margin-top: 21px;
+}
+
+.fs-22 {
+  font-size: 22px;
+}
+
+.m-22 {
+  margin: 22px;
+}
+
+.fs-22 {
+  margin-top: 22px;
+}
+
+.fs-23 {
+  font-size: 23px;
+}
+
+.m-23 {
+  margin: 23px;
+}
+
+.fs-23 {
+  margin-top: 23px;
+}
+
+.fs-24 {
+  font-size: 24px;
+}
+
+.m-24 {
+  margin: 24px;
+}
+
+.fs-24 {
+  margin-top: 24px;
+}
+
+.fs-25 {
+  font-size: 25px;
+}
+
+.m-25 {
+  margin: 25px;
+}
+
+.fs-25 {
+  margin-top: 25px;
+}
+
+.fs-26 {
+  font-size: 26px;
+}
+
+.m-26 {
+  margin: 26px;
+}
+
+.fs-26 {
+  margin-top: 26px;
+}
+
+.fs-27 {
+  font-size: 27px;
+}
+
+.m-27 {
+  margin: 27px;
+}
+
+.fs-27 {
+  margin-top: 27px;
+}
+
+.fs-28 {
+  font-size: 28px;
+}
+
+.m-28 {
+  margin: 28px;
+}
+
+.fs-28 {
+  margin-top: 28px;
+}
+
+.fs-29 {
+  font-size: 29px;
+}
+
+.m-29 {
+  margin: 29px;
+}
+
+.fs-29 {
+  margin-top: 29px;
+}
+
+.fs-30 {
+  font-size: 30px;
+}
+
+.m-30 {
+  margin: 30px;
+}
+
+.fs-30 {
+  margin-top: 30px;
+}
+
+.fs-31 {
+  font-size: 31px;
+}
+
+.m-31 {
+  margin: 31px;
+}
+
+.fs-31 {
+  margin-top: 31px;
+}
+
+.fs-32 {
+  font-size: 32px;
+}
+
+.m-32 {
+  margin: 32px;
+}
+
+.fs-32 {
+  margin-top: 32px;
+}
+
+.fs-33 {
+  font-size: 33px;
+}
+
+.m-33 {
+  margin: 33px;
+}
+
+.fs-33 {
+  margin-top: 33px;
+}
+
+.fs-34 {
+  font-size: 34px;
+}
+
+.m-34 {
+  margin: 34px;
+}
+
+.fs-34 {
+  margin-top: 34px;
+}
+
+.fs-35 {
+  font-size: 35px;
+}
+
+.m-35 {
+  margin: 35px;
+}
+
+.fs-35 {
+  margin-top: 35px;
+}
+
+.fs-36 {
+  font-size: 36px;
+}
+
+.m-36 {
+  margin: 36px;
+}
+
+.fs-36 {
+  margin-top: 36px;
+}
+
+.fs-37 {
+  font-size: 37px;
+}
+
+.m-37 {
+  margin: 37px;
+}
+
+.fs-37 {
+  margin-top: 37px;
+}
+
+.fs-38 {
+  font-size: 38px;
+}
+
+.m-38 {
+  margin: 38px;
+}
+
+.fs-38 {
+  margin-top: 38px;
+}
+
+.fs-39 {
+  font-size: 39px;
+}
+
+.m-39 {
+  margin: 39px;
+}
+
+.fs-39 {
+  margin-top: 39px;
+}
+
+.fs-40 {
+  font-size: 40px;
+}
+
+.m-40 {
+  margin: 40px;
+}
+
+.fs-40 {
+  margin-top: 40px;
+}
+
+.fs-41 {
+  font-size: 41px;
+}
+
+.m-41 {
+  margin: 41px;
+}
+
+.fs-41 {
+  margin-top: 41px;
+}
+
+.fs-42 {
+  font-size: 42px;
+}
+
+.m-42 {
+  margin: 42px;
+}
+
+.fs-42 {
+  margin-top: 42px;
+}
+
+.fs-43 {
+  font-size: 43px;
+}
+
+.m-43 {
+  margin: 43px;
+}
+
+.fs-43 {
+  margin-top: 43px;
+}
+
+.fs-44 {
+  font-size: 44px;
+}
+
+.m-44 {
+  margin: 44px;
+}
+
+.fs-44 {
+  margin-top: 44px;
+}
+
+.fs-45 {
+  font-size: 45px;
+}
+
+.m-45 {
+  margin: 45px;
+}
+
+.fs-45 {
+  margin-top: 45px;
+}
+
+.fs-46 {
+  font-size: 46px;
+}
+
+.m-46 {
+  margin: 46px;
+}
+
+.fs-46 {
+  margin-top: 46px;
+}
+
+.fs-47 {
+  font-size: 47px;
+}
+
+.m-47 {
+  margin: 47px;
+}
+
+.fs-47 {
+  margin-top: 47px;
+}
+
+.fs-48 {
+  font-size: 48px;
+}
+
+.m-48 {
+  margin: 48px;
+}
+
+.fs-48 {
+  margin-top: 48px;
+}
+
+.fs-49 {
+  font-size: 49px;
+}
+
+.m-49 {
+  margin: 49px;
+}
+
+.fs-49 {
+  margin-top: 49px;
+}
+
+.fs-50 {
+  font-size: 50px;
+}
+
+.m-50 {
+  margin: 50px;
+}
+
+.fs-50 {
+  margin-top: 50px;
+}
+
+.fs-51 {
+  font-size: 51px;
+}
+
+.m-51 {
+  margin: 51px;
+}
+
+.fs-51 {
+  margin-top: 51px;
+}
+
+.fs-52 {
+  font-size: 52px;
+}
+
+.m-52 {
+  margin: 52px;
+}
+
+.fs-52 {
+  margin-top: 52px;
+}
+
+.fs-53 {
+  font-size: 53px;
+}
+
+.m-53 {
+  margin: 53px;
+}
+
+.fs-53 {
+  margin-top: 53px;
+}
+
+.fs-54 {
+  font-size: 54px;
+}
+
+.m-54 {
+  margin: 54px;
+}
+
+.fs-54 {
+  margin-top: 54px;
+}
+
+.fs-55 {
+  font-size: 55px;
+}
+
+.m-55 {
+  margin: 55px;
+}
+
+.fs-55 {
+  margin-top: 55px;
+}
+
+.fs-56 {
+  font-size: 56px;
+}
+
+.m-56 {
+  margin: 56px;
+}
+
+.fs-56 {
+  margin-top: 56px;
+}
+
+.fs-57 {
+  font-size: 57px;
+}
+
+.m-57 {
+  margin: 57px;
+}
+
+.fs-57 {
+  margin-top: 57px;
+}
+
+.fs-58 {
+  font-size: 58px;
+}
+
+.m-58 {
+  margin: 58px;
+}
+
+.fs-58 {
+  margin-top: 58px;
+}
+
+.fs-59 {
+  font-size: 59px;
+}
+
+.m-59 {
+  margin: 59px;
+}
+
+.fs-59 {
+  margin-top: 59px;
+}
+
+.fs-60 {
+  font-size: 60px;
+}
+
+.m-60 {
+  margin: 60px;
+}
+
+.fs-60 {
+  margin-top: 60px;
+}
+
+.fs-61 {
+  font-size: 61px;
+}
+
+.m-61 {
+  margin: 61px;
+}
+
+.fs-61 {
+  margin-top: 61px;
+}
+
+.fs-62 {
+  font-size: 62px;
+}
+
+.m-62 {
+  margin: 62px;
+}
+
+.fs-62 {
+  margin-top: 62px;
+}
+
+.fs-63 {
+  font-size: 63px;
+}
+
+.m-63 {
+  margin: 63px;
+}
+
+.fs-63 {
+  margin-top: 63px;
+}
+
+.fs-64 {
+  font-size: 64px;
+}
+
+.m-64 {
+  margin: 64px;
+}
+
+.fs-64 {
+  margin-top: 64px;
+}
+
+.fs-65 {
+  font-size: 65px;
+}
+
+.m-65 {
+  margin: 65px;
+}
+
+.fs-65 {
+  margin-top: 65px;
+}
+
+.fs-66 {
+  font-size: 66px;
+}
+
+.m-66 {
+  margin: 66px;
+}
+
+.fs-66 {
+  margin-top: 66px;
+}
+
+.fs-67 {
+  font-size: 67px;
+}
+
+.m-67 {
+  margin: 67px;
+}
+
+.fs-67 {
+  margin-top: 67px;
+}
+
+.fs-68 {
+  font-size: 68px;
+}
+
+.m-68 {
+  margin: 68px;
+}
+
+.fs-68 {
+  margin-top: 68px;
+}
+
+.fs-69 {
+  font-size: 69px;
+}
+
+.m-69 {
+  margin: 69px;
+}
+
+.fs-69 {
+  margin-top: 69px;
+}
+
+.fs-70 {
+  font-size: 70px;
+}
+
+.m-70 {
+  margin: 70px;
+}
+
+.fs-70 {
+  margin-top: 70px;
+}
+
+.fs-71 {
+  font-size: 71px;
+}
+
+.m-71 {
+  margin: 71px;
+}
+
+.fs-71 {
+  margin-top: 71px;
+}
+
+.fs-72 {
+  font-size: 72px;
+}
+
+.m-72 {
+  margin: 72px;
+}
+
+.fs-72 {
+  margin-top: 72px;
+}
+
+.fs-73 {
+  font-size: 73px;
+}
+
+.m-73 {
+  margin: 73px;
+}
+
+.fs-73 {
+  margin-top: 73px;
+}
+
+.fs-74 {
+  font-size: 74px;
+}
+
+.m-74 {
+  margin: 74px;
+}
+
+.fs-74 {
+  margin-top: 74px;
+}
+
+.fs-75 {
+  font-size: 75px;
+}
+
+.m-75 {
+  margin: 75px;
+}
+
+.fs-75 {
+  margin-top: 75px;
+}
+
+.fs-76 {
+  font-size: 76px;
+}
+
+.m-76 {
+  margin: 76px;
+}
+
+.fs-76 {
+  margin-top: 76px;
+}
+
+.fs-77 {
+  font-size: 77px;
+}
+
+.m-77 {
+  margin: 77px;
+}
+
+.fs-77 {
+  margin-top: 77px;
+}
+
+.fs-78 {
+  font-size: 78px;
+}
+
+.m-78 {
+  margin: 78px;
+}
+
+.fs-78 {
+  margin-top: 78px;
+}
+
+.fs-79 {
+  font-size: 79px;
+}
+
+.m-79 {
+  margin: 79px;
+}
+
+.fs-79 {
+  margin-top: 79px;
+}
+
+.fs-80 {
+  font-size: 80px;
+}
+
+.m-80 {
+  margin: 80px;
+}
+
+.fs-80 {
+  margin-top: 80px;
+}
+
+.fs-81 {
+  font-size: 81px;
+}
+
+.m-81 {
+  margin: 81px;
+}
+
+.fs-81 {
+  margin-top: 81px;
+}
+
+.fs-82 {
+  font-size: 82px;
+}
+
+.m-82 {
+  margin: 82px;
+}
+
+.fs-82 {
+  margin-top: 82px;
+}
+
+.fs-83 {
+  font-size: 83px;
+}
+
+.m-83 {
+  margin: 83px;
+}
+
+.fs-83 {
+  margin-top: 83px;
+}
+
+.fs-84 {
+  font-size: 84px;
+}
+
+.m-84 {
+  margin: 84px;
+}
+
+.fs-84 {
+  margin-top: 84px;
+}
+
+.fs-85 {
+  font-size: 85px;
+}
+
+.m-85 {
+  margin: 85px;
+}
+
+.fs-85 {
+  margin-top: 85px;
+}
+
+.fs-86 {
+  font-size: 86px;
+}
+
+.m-86 {
+  margin: 86px;
+}
+
+.fs-86 {
+  margin-top: 86px;
+}
+
+.fs-87 {
+  font-size: 87px;
+}
+
+.m-87 {
+  margin: 87px;
+}
+
+.fs-87 {
+  margin-top: 87px;
+}
+
+.fs-88 {
+  font-size: 88px;
+}
+
+.m-88 {
+  margin: 88px;
+}
+
+.fs-88 {
+  margin-top: 88px;
+}
+
+.fs-89 {
+  font-size: 89px;
+}
+
+.m-89 {
+  margin: 89px;
+}
+
+.fs-89 {
+  margin-top: 89px;
+}
+
+.fs-90 {
+  font-size: 90px;
+}
+
+.m-90 {
+  margin: 90px;
+}
+
+.fs-90 {
+  margin-top: 90px;
+}
+
+.fs-91 {
+  font-size: 91px;
+}
+
+.m-91 {
+  margin: 91px;
+}
+
+.fs-91 {
+  margin-top: 91px;
+}
+
+.fs-92 {
+  font-size: 92px;
+}
+
+.m-92 {
+  margin: 92px;
+}
+
+.fs-92 {
+  margin-top: 92px;
+}
+
+.fs-93 {
+  font-size: 93px;
+}
+
+.m-93 {
+  margin: 93px;
+}
+
+.fs-93 {
+  margin-top: 93px;
+}
+
+.fs-94 {
+  font-size: 94px;
+}
+
+.m-94 {
+  margin: 94px;
+}
+
+.fs-94 {
+  margin-top: 94px;
+}
+
+.fs-95 {
+  font-size: 95px;
+}
+
+.m-95 {
+  margin: 95px;
+}
+
+.fs-95 {
+  margin-top: 95px;
+}
+
+.fs-96 {
+  font-size: 96px;
+}
+
+.m-96 {
+  margin: 96px;
+}
+
+.fs-96 {
+  margin-top: 96px;
+}
+
+.fs-97 {
+  font-size: 97px;
+}
+
+.m-97 {
+  margin: 97px;
+}
+
+.fs-97 {
+  margin-top: 97px;
+}
+
+.fs-98 {
+  font-size: 98px;
+}
+
+.m-98 {
+  margin: 98px;
+}
+
+.fs-98 {
+  margin-top: 98px;
+}
+
+.fs-99 {
+  font-size: 99px;
+}
+
+.m-99 {
+  margin: 99px;
+}
+
+.fs-99 {
+  margin-top: 99px;
+}
+
+.fs-100 {
+  font-size: 100px;
+}
+
+.m-100 {
+  margin: 100px;
+}
+
+.fs-100 {
+  margin-top: 100px;
+}/*# sourceMappingURL=classwork.css.map */

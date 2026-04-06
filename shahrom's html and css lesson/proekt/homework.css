@@ -1,0 +1,157 @@
+body{
+    width: auto;
+    height: auto;
+    font-family: "Raleway", sans-serif;
+    background-color: #f1f1f1 !important;
+    padding: 0%;
+    margin: 0%;
+}
+
+.zogolovok{
+    text-align: center;
+}
+.zogolovok h1{
+    font-weight: 400;
+    font-family: ;
+}
+.text{
+    font-size: 19px;
+    font-weight: normal;
+}
+.span1{
+    background-color: black;
+    color: white;
+    padding-left: 8px;
+    padding-right: 8px;
+    text-align: center;
+}
+.slaydi{
+    width: 92%;
+    height: 1200px;
+    margin-left: 4%;
+    margin-top: 5%;
+    display: flex;
+    gap: 3%;
+}
+.slayd1{
+    width: 65%;
+    height: 100%;
+    gap: 2.5%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.slayd1 img{
+    width: 100%;
+}
+.slayd2{
+    width: 32%;
+    height: 94%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1%;
+}
+.minislayd{
+    color: rgb(0, 0, 0);    height: 47.5%;
+    background-color: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    
+}
+.text4{
+    padding-left: 2%;
+}
+.btm1{
+    width: 100%;
+    gap: 50%;
+    height: 1%;
+    display: flex;
+    align-items: center;
+    padding-left: 2%;
+    gap: 65%;
+}
+.redmi{
+    font-weight: normal;
+    color: black;
+    padding-left: 3%;
+    padding-right: 3%;
+    background-color: white;
+    border: solid lightgray 1px;
+}
+.hhh4{
+    padding-left: 1%;
+    padding-right: 1%;
+    width: 15%;
+    text-align: center;
+    padding-bottom: 0.1%;
+    padding-top: 0.1%;
+    border: solid 1px rgb(230, 230, 230);
+    margin-top: 5%;
+}
+
+.end{
+    width: 100%;
+    height: 150px;
+    margin-top: 4%;
+    background-color: rgb(170, 170, 170);
+}
+.slaydiki{
+    width: 100%;
+    height: 39%;
+    background-color: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+
+}
+.sldk img{
+    width: 100%;
+    height: auto;
+}
+.sldk1{
+    height: 30%;
+    background-color: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+.sldk2{
+    height: 22%;
+    background-color: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+.sldk h2{
+    padding-left: 3%;
+    
+}
+.sldk p{
+    padding-left: 3%;
+    padding-right: 3%;
+}
+.txtzagalovok{
+    background-color: rgb(215, 215, 215);
+    height: 20%;
+    padding-left: 3%;
+    margin-top: -4.1%;
+    align-items: center;
+    display: flex;
+}
+.txtzagalovok h3{
+    font-weight: normal;
+}
+.txtikon{
+    height: 22%;
+    padding-left: 3%;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    gap: 4%;
+}
+.bdr{
+    border-bottom: solid 1px rgb(221, 221, 221);
+}
+.minifoto{
+    width: 12%;
+    height: 60%;
+}
+.minitxt1{
+    margin-top: -15px;
+}
+.minifoto img{
+    width: 100%;
+    height: 100%;
+}

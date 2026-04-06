@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+}
+
+$color-map: (
+    yellow: #F0E714,
+    white: #fff,
+    white20: #F3F4F6,
+    gray20: #989898,
+    gray40: #D3D3D3,
+    yellow20: #F0E71433,
+    bluedark: #101C26,
+);
+@each $name, $value in $color-map {
+    .bg-#{$name} {
+        background-color: $value;
+    }
+}
+
+
+$color-map: (
+    black: black,
+    white: #fff,
+    gray: #BAB9B9,
+    yellow: #F0E714,
+    gray60: #555C68,
+    gray80: #8791A0,
+    gray100: #B3B3B3,
+);
+@each $name, $value in $color-map {
+    .color-#{$name} {
+        color: $value;
+    }
+}
+
+
+$color-map: (
+    gray20: #989898,
+    white: #fff,
+);
+@each $name, $value in $color-map {
+    .borcolor-#{$name} {
+        border-color: $value;
+    }
+}
+
+
+$displays: block, inline, inline-block, flex, grid, table, none;
+@each $i in $displays {
+    .display-#{$i} {
+        display:$i;
+    }
+}
+
+
+$border-radius: none;
+@each $i in $border-radius {
+    .border-#{$i} {
+        border-radius:$i;
+    }
+}
+
+
+$justify-content: flex-start, flex-end, center, space-between, space-around, space-evenly;
+@each $i in $justify-content {
+    .justify-#{$i} {
+        justify-content:$i;
+    }
+}
+
+
+$align-items: flex-start, flex-end, center, stretch, baseline;
+@each $i in $align-items {
+    .align-#{$i} {
+        align-items:$i;
+    }
+}
+
+
+@for $i from 10 to 1000 {
+    .w-#{$i} {
+        width: #{$i}px;
+    }
+    .h-#{$i} {
+        height: #{$i}px;
+    }
+}
+
+
+@for $i from 1 to 100 {
+    .font-#{$i} {
+        font-size: #{$i}px;
+    }
+}
+
+
+@for $i from 1 to 500 {
+    .mg-#{$i} {
+        margin: #{$i}px;
+    }
+    .mgt-#{$i} {
+        margin-top: #{$i}px;
+    }
+    .mgb-#{$i} {
+        margin-bottom: #{$i}px;
+    }
+    .mgl-#{$i} {
+        margin-left: #{$i}px;
+    }
+    .mgb-#{$i} {
+        margin-right: #{$i}px;
+    }
+}
+
+
+@for $i from 1 to 500 {
+    .pd-#{$i} {
+        padding: #{$i}px;
+    }
+    .pdt-#{$i} {
+        padding-top: #{$i}px;
+    }
+    .pdb-#{$i} {
+        padding-bottom: #{$i}px;
+    }
+    .pdl-#{$i} {
+        padding-left: #{$i}px;
+    }
+    .pdr-#{$i} {
+        padding-right: #{$i}px;
+    }
+}
+
+
+@for $i from 1 to 100 {
+    .border-#{$i} {
+        border: #{$i}px;
+    }
+    .bortop-#{$i} {
+        border-top: #{$i}px;
+    }
+    .borleft-#{$i} {
+        border-left: #{$i}px;
+    }
+    .borright-#{$i} {
+        border-right: #{$i}px;
+    }
+    .borbottom-#{$i} {
+        border-bottom: #{$i}px;
+    }
+}
+
+
+@for $i from 1 to 100 {
+    .borradius-#{$i} {
+        border-radius: #{$i}px;
+    }
+    .bortopleft-#{$i} {
+        border-top-left-radius: #{$i}px;
+    }
+    .bortopright-#{$i} {
+        border-top-right-radius: #{$i}px;
+    }
+    .borbottomleft-#{$i} {
+        border-bottom-left-radius: #{$i}px;
+    }
+    .borbottomright-#{$i} {
+         border-bottom-right-radius: #{$i}px;
+    }
+}
+
+$color1: #F0E714;
+$color2: #24272E;
+$font-size1: 18px;
+$font2: 32px;
+$mg-top: 35px;
+$mg-top1: 25px;
+$bor-radius1: 5px;
+$bor-none: none;
+
+.zagalovka1 {
+    margin-top: 10px;
+    width: 300px;
+    padding-left: 200px;
+    .btn1 {
+        width: 100px;
+        height: 40px;
+        border: none;
+        border-radius: 30px;
+        background-color: #101C26;
+        border: 1px solid #CECECE;
+        color: white;
+    }
+    .btn2 {
+        margin-left: 10px;
+        width: 120px;
+        height: 40px;
+        border: none;
+        border-radius: 30px;
+        background-color: #F0E714;
+        border: 1px solid #CECECE;
+        color: black;
+    }
+}
+
+        .zagalovka4 {
+            display: flex;
+        
+        }
+        .txt1 {
+            display: flex;
+           
+        }

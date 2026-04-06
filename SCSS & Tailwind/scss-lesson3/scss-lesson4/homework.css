@@ -1,0 +1,348 @@
+* {
+  margin: 0;
+}
+
+.zagalovka1 {
+  width: 88%;
+  display: flex;
+  margin: 40px auto;
+}
+.zagalovka1 .mobain1 {
+  display: flex;
+  width: 40%;
+  justify-content: space-around;
+  font-size: 18px;
+  color: #222222;
+  margin-left: 400px;
+  padding-top: 7px;
+}
+.zagalovka1 .login {
+  width: 70px;
+  height: 35px;
+  margin-left: 325px;
+  border-radius: 25px;
+  border: none;
+  background-color: #24AB70;
+  color: white;
+}
+
+.zagalovka2 {
+  display: flex;
+  width: 100%;
+  height: 600px;
+  margin: 0px auto;
+}
+.zagalovka2 .left1 {
+  width: 41%;
+  margin-left: 100px;
+  background-color: rgba(36, 171, 112, 0.0392156863);
+}
+.zagalovka2 .left1 .find {
+  padding: 100px 80px 40px 80px;
+  width: 70%;
+  font-size: 58px;
+}
+.zagalovka2 .left1 .find2 {
+  width: 70%;
+  padding-left: 80px;
+  color: #555555;
+  font-size: 18px;
+  padding-bottom: 35px;
+}
+.zagalovka2 .right1 img {
+  width: 120%;
+  height: 80vh;
+  background-image: url(./image\ \(11\).png);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: 50% 50%;
+  justify-content: center;
+  align-items: center;
+  border-top-right-radius: 40px;
+}
+.zagalovka2 .mobain2 {
+  display: flex;
+  width: 180px;
+  gap: 5%;
+  padding-left: 80px;
+}
+.zagalovka2 .mobain2 .find3 {
+  padding-top: 20px;
+  font-size: 18px;
+  font-weight: bolder;
+}
+
+.our {
+  margin: 100px 0px 20px 100px;
+  font-size: 40px;
+}
+
+.zagalovka3 {
+  display: flex;
+  width: 86%;
+  margin: 0px auto;
+  justify-content: space-between;
+}
+.zagalovka3 .ipsum {
+  color: #555555;
+  width: 30%;
+}
+.zagalovka3 .view {
+  width: 80px;
+  height: 33px;
+  border-radius: 30px;
+  background-color: rgba(36, 171, 112, 0.1019607843);
+  color: #24AB70;
+  border: none;
+}
+
+.zagalovka4 {
+  display: flex;
+  width: 90%;
+  justify-content: space-around;
+  margin: 30px auto;
+}
+.zagalovka4 .main1 {
+  height: 48 0px;
+  border-radius: 15px;
+  background-color: #FAFAFA;
+}
+.zagalovka4 .main1 .london {
+  margin: 20px 30px;
+  color: #24AB70;
+}
+.zagalovka4 .main1 .danu {
+  margin: -15px 0px 0px 30px;
+}
+.zagalovka4 .main2 {
+  display: flex;
+  margin: 20px 0px 0px 30px;
+}
+.zagalovka4 .main2 .sum {
+  margin-right: 15px;
+}
+
+.zagalovka5 {
+  display: flex;
+  width: 86%;
+  height: 380px;
+  margin: 150px auto;
+}
+.zagalovka5 .left2 {
+  width: 30%;
+}
+.zagalovka5 .left2 .we {
+  width: 95%;
+  font-size: 40px;
+}
+.zagalovka5 .left2 .standart {
+  width: 90%;
+  margin-top: 15px;
+  color: #555555;
+  font-size: 17px;
+}
+.zagalovka5 .left2 .now {
+  width: 120px;
+  height: 40px;
+  border-radius: 30px;
+  background-color: #24AB70;
+  color: white;
+  border: none;
+  margin-top: 45px;
+}
+.zagalovka5 .right2 {
+  width: 70%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 5% 0%;
+  margin-left: 10px;
+}
+.zagalovka5 .right2 .box1 {
+  width: 22%;
+  border: 1px solid lightgray;
+  background-color: #fafafa;
+  border-radius: 15px;
+  text-align: center;
+}
+.zagalovka5 .right2 .box2 {
+  width: 22%;
+  border: 1px solid lightgray;
+  background-color: #fafafa;
+  border-radius: 15px;
+  box-shadow: 0px 0px 10px 5px lightgray;
+  text-align: center;
+}
+.zagalovka5 .right2 .box1 img {
+  margin: 40px 0px 15px 0px;
+}
+.zagalovka5 .right2 .box1 p {
+  color: #222222;
+}
+.zagalovka5 .right2 .box2 img {
+  margin: 40px 0px 15px 0px;
+}
+.zagalovka5 .right2 .box2 p {
+  color: #222222;
+}
+
+.zagalovka6 {
+  display: flex;
+  width: 88%;
+  margin: 0px auto;
+}
+.zagalovka6 .right3 {
+  width: 75%;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+  background-color: #F4FBF8;
+}
+.zagalovka6 .right3 .discover {
+  font-size: 50px;
+  margin: 110px 50px 20px 50px;
+}
+.zagalovka6 .right3 .lorem1 {
+  font-size: 20px;
+  width: 550px;
+  margin: 20px 50px;
+  color: #555555;
+}
+.zagalovka6 .right3 .lorem2 {
+  font-size: 20px;
+  width: 550px;
+  margin: 30px 50px;
+  color: #555555;
+}
+.zagalovka6 .right3 .moree {
+  width: 150px;
+  height: 45px;
+  border: none;
+  border-radius: 30px;
+  margin: 20px 50px;
+  background-color: #24AB70;
+  color: white;
+}
+
+.zagalovka7 {
+  display: flex;
+  width: 88%;
+  margin: 140px auto;
+}
+.zagalovka7 .left4 {
+  background-color: #FAFAFA;
+  border-top-left-radius: 30px;
+  border-bottom-left-radius: 30px;
+}
+.zagalovka7 .txt1 {
+  width: 66%;
+  font-size: 18px;
+  margin: 80px 60px 20px 100px;
+  color: #555555;
+}
+.zagalovka7 .alex {
+  margin: 50px 60px 15px 100px;
+  color: #222222;
+}
+.zagalovka7 .txt2 {
+  margin: 0px 60px 20px 100px;
+  color: #555555;
+  font-size: 18px;
+}
+
+.zagalovka8 {
+  width: 88%;
+  height: 80vh;
+  margin: 0px auto;
+  background-image: url(./map\ \(1\).png);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: 50% 50%;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+}
+.zagalovka8 .zagalovka9 {
+  width: 80%;
+  height: 150px;
+  display: flex;
+  position: absolute;
+  top: 3660px;
+  left: 150px;
+  background-color: white;
+  border-radius: 30px;
+  justify-content: space-around;
+}
+.zagalovka8 .locationnn {
+  font-size: 30px;
+  margin: 30px 0px 15px 70px;
+}
+.zagalovka8 .txt3 {
+  width: 65%;
+  font-size: 18px;
+  color: #555555;
+  margin: 0px 0px 0px 70px;
+}
+.zagalovka8 .right5 {
+  width: 35%;
+  margin: 30px 0px 15px 0px;
+}
+.zagalovka8 .txt4 {
+  width: 55%;
+  margin-top: 40px;
+  height: 30px;
+  background-color: #FAFAFA;
+  padding: 5px 40px;
+  border: none;
+  border-radius: 30px;
+}
+.zagalovka8 .txt5 {
+  position: absolute;
+  top: 70px;
+  left: 1030px;
+  width: 100px;
+  height: 40px;
+  border-radius: 30px;
+  background-color: #24AB70;
+  border: none;
+  color: white;
+}
+
+.zagalovka11 {
+  display: flex;
+  width: 100%;
+  height: 380px;
+  margin-top: 80px;
+}
+.zagalovka11 .main1 {
+  width: 20%;
+  padding: 100px 120px;
+}
+.zagalovka11 .main1 .best {
+  color: #555555;
+  width: 150px;
+  line-height: 25px;
+  font-size: 16px;
+  margin-top: 20px;
+  margin-bottom: 25px;
+}
+.zagalovka11 .main2 {
+  display: flex;
+  gap: 5%;
+}
+.zagalovka11 .main3 {
+  display: flex;
+  width: 45%;
+  justify-content: space-around;
+  margin-left: 220px;
+  margin-top: 110px;
+  line-height: 35px;
+}
+.zagalovka11 .main3 .first p {
+  color: black;
+}
+.zagalovka11 .second p {
+  color: black;
+}
+.zagalovka11 .third p {
+  color: black;
+}/*# sourceMappingURL=homework.css.map */

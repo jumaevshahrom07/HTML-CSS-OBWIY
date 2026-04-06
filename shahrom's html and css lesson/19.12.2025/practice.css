@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #3269A0;
+    width: auto;
+    height: auto;
+    padding-left: 15%;
+}
+fieldset{
+    width: 80%;
+    padding: 4%;
+    font-size: 30px;
+    color: white;
+    margin-top: 1%;
+    height: 70vh;
+}
+.motherdiv{
+    display: flex;
+    justify-content: center;
+    gap: 3%;
+}
+.slevo{
+    display: grid;
+    grid-template-rows: 1fr ;
+    text-align: right;
+    gap: 13.3%;
+
+}
+.sprava{
+    display: grid;
+    grid-template-rows: 1fr ;
+    gap: 12%;
+    align-items: center;
+}
+.number{
+    width: 8%;
+}
+input, select{
+    padding: 0.8%;
+    height: 75%;
+    border-radius: 3px;
+}

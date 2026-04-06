@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+}
+body {
+    margin-top: px;
+    height: 450vh;
+    width: 100%;
+}
+.ink {
+    margin-left: 120px;
+    width: 120px;
+    height: 100px;
+}
+.all {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    background-color: #E1EDE6;
+    height: 100px;
+    position: sticky;
+    top: 0;
+    margin-bottom: 30px;
+}
+.all p {
+    margin: 0px 30px;
+    font-size: 18px;
+}
+.right {
+    display: flex;
+    margin: 35px 120px;
+}
+.shopping {
+    width: 20px;
+    height: 20px;
+}
+.bird {
+    margin-left: 250px;
+    width: 450px;
+    height: 500px;
+    margin-top: -20px;
+}
+.all2 {
+    display: flex;
+    width: 100%;
+    height: 70vh;
+    color: white;
+    gap: 5%;
+}
+h1 {
+    font-size: 50px;
+    margin-top: 90px;
+    color: black;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+span {
+    color: rgb(71, 127, 71);
+}
+p {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 65px;
+}
+.txt1 {
+    border: 1px solid green;
+    display: inline;
+    padding: 15px 50px 15px 50px;
+    color: green;
+    font-size: 16px;
+}
+.all3 {
+    width: 70%;
+    height: 5vh;
+    margin: auto;
+    margin-top: 50px;
+}
+.zagalovka {
+    display: flex;
+    justify-content: space-between;
+}
+.zagalovka h2 {
+    font-size: 30px;
+    font-weight: normal;
+}
+.right3 {
+    width: 30%;
+    display: flex;
+    margin-right: 50px;
+    justify-content: space-between;
+}
+.pp {
+    width: 80px;
+    font-size: 16px;
+    font-weight: normal;
+    background-color: #376B44;
+    color: #F4F6F5;
+    border-radius: 20px;
+    padding: 7px;
+    text-align: center;
+}
+.p {
+    width: 80px;
+    font-size: 16px;
+    font-weight: normal;
+    background-color: #D4E8D9;
+    color: black;
+    border-radius: 20px;
+    padding: 7px;
+    text-align: center;
+}
+.user {
+    width: 70%;
+    height: 650px;
+    display: flex;
+    margin: 0px 230px;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 2%;
+}
+.users {
+    width: 35%;
+    height: 620px;
+    padding: 15px;
+    background-color: #E1EDE6;
+    margin: 0px 0px;
+}
+.foto {
+    width: 310px;
+    height: 400px;
+}
+.alf {
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.users h2 {
+    font-weight: normal;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+.color {
+    color:black;
+    font-size: 18px;
+}
+.money {
+    font-size: 20px;
+    margin-top: -30px;
+    margin-bottom: 10px;
+    color: #598D66;
+}
+button {
+    width: 300px;
+    font-size: 16px;
+    padding: 15px;
+    border: 1px solid #598D66;
+    color: #598D66;  
+}
+.promo {
+    width: 100%;
+    height: auto;
+    margin-top: 30px;
+}
+.all4 {
+    width: 80%;
+    height: auto;
+    margin: 60px auto;
+    display: flex;
+    gap: 3%;
+}
+.pencil {
+    width: 400px;
+    height: 400px;
+}
+.right4 h1 {
+    margin-top: 110px;
+    font-size: 40px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+.right4 p {
+    color: #2C2D35;
+    font-size: 24px;
+}
+.fotos {
+    display: flex;
+    gap: 20%;
+    margin-top: -40px;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+}
+.all5 {
+    width: 100%;
+    height: 130px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    background-color: #E1EDE6;
+}
+.text1 {
+    width: 15%;
+    margin: 0px 6%;
+}
+.nomer {
+    margin-top: 20px;
+    margin-bottom: -1px;
+    font-size: 16px;
+    color: #2C2D35;
+}
+.master {
+    color: #86928B;
+    font-size: 15px;
+    margin-top: 5px;
+}
+.ink85 {
+    margin-top: 10px;
+}
+.rep {
+    margin-top: 10px;
+    font-size: 17px;
+    color: #2C2D35;
+}
+.fr1 {
+    margin-top: -60px;
+    color: #86928B;
+    font-size: 16px;
+}
+.fr2 {
+    margin-top: 10px;
+    color: #2C2D35;
+    font-size: 16px;
+}
+.fr3 {
+    margin-top: -60px;
+    color: #86928B;
+    font-size: 16px;
+}
+.photo {
+    width: 18px;
+    height: 18px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 100%;
+    margin-top: 10px;
+}
+.txt5 {
+    margin-top: 10px;
+    font-size: 10px;
+    color: #86928B;
+}
+.txt6 {
+    margin-top: -64px;
+    font-size: 10px;
+    color: #86928B;
+}

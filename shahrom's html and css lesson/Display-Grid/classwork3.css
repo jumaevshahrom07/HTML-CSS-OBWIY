@@ -1,0 +1,11 @@
+* {
+    margin: 0;
+}
+body {
+    padding: 30px;
+}
+input {
+    background-color: whitesmoke;
+    border: 1px solid lightgray;
+    padding: 10px 20px;
+}

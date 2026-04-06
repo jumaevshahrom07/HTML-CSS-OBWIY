@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+}
+
+.box {
+    width: 450px;
+    height: 200px;
+}
+.box1 {
+    background-color: orange;
+}
+.box2 {
+    background-color: skyblue;
+}
+.box3 {
+    background-color: lightgreen;
+}
+.box4 {
+    background-color: brown;
+}
+.all{
+    display: flex;
+   justify-content: center; ba darozi
+   background-color: aqua;
+   height: 400px;
+   font-size: 40px;
+   text-align: center;
+   align-items: baseline;  dar daruni div ba balandi
+}

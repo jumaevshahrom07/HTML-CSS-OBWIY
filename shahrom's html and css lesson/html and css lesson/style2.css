@@ -1,0 +1,38 @@
+body{
+    padding: 0px;
+    margin: 0px;
+}
+.menu{
+    background-color: teal;
+    width: autopx;
+    height: 70px;
+    justify-content: left;
+    display: flex;
+    padding-left: 20px;
+    color: white;
+    align-items: center;
+    font-size: 20px;
+    padding-bottom: 0px;
+}
+.box1{
+    width: auto;
+    height: 265px;
+    display: flex;
+    padding-left: 210px;
+    padding-top: 15px;
+}
+.photo1{
+    padding-right: 30px;
+}
+.h3 {
+    font-weight: normal;
+}
+.h2 {
+    font-weight: normal;
+}
+.box2{
+    width: auto;
+    height: 265px;
+    display: flex;
+    padding-left: 210px;
+}

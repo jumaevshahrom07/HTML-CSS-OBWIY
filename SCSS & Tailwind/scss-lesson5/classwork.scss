@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+}
+
+$bg-colors: red, green, blue;
+@each $i in $bg-colors {
+    .bg-#{$i} {
+        background-color: $i;
+    }
+}
+
+$displays: block, inline, inline-block, flex, grid, table, none;
+@each $i in $displays {
+    .display-#{$i} {
+        display: $i;
+    }
+}
+
+@for $i from 100 to 1001 {
+    .w-#{$i} {
+        width: #{$i}px;
+    }
+    .h-#{$i} {
+        height: #{$i}px;
+    }
+}
+
+
+$color-map: (
+    red: rgb(175, 36, 36),
+    blue: rgb(46, 46, 168),
+    orange: rgb(226, 169, 63),
+    green: rgb(22, 193, 22),
+);
+
+@each $name, $value in $color-map {
+    .bg-#{$name} {
+        background-color: $value;
+    }
+}
+

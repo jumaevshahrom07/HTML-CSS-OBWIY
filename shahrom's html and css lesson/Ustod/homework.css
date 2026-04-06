@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+}
+
+
+
+.food {
+    width: 24%;
+    text-align: center;
+}
+.food h2 {
+    margin: 20px 0px;
+}
+.food img {
+    width: 100%;
+}
+.foods {
+    display: flex;
+    gap: 1.33%;
+    width: 80%;
+    margin: 20px auto;
+}
+
+
+
+.left {
+    width: 32%;
+}
+.center {
+    width: 32%;
+}
+.right {
+    width: 32%;
+}
+.footer {
+    display: flex;
+    gap: 2%;
+    width: 80%;
+    margin: 50px auto;
+}
+.left p{
+    margin-top: 20px;
+}
+.tegs {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+.tegs p {
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
+
+.blog img {
+    width: 50px;
+    height: 50px;
+}
+.blog {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0px;
+}
+.blog:hover {
+    background-color: lightgray;
+    color: skyblue;
+}
+.blog p {
+    margin-top: 10px;
+} 
